@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kiosk – SP@TKAUF · Spätkauf in Berlin-Adlershof</title>
+  <meta name="description" content="Kiosk – SP@TKAUF in Berlin-Adlershof. Snacks, Getränke & mehr. Öffnungszeiten, Standort und Route auf einen Blick." />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Kiosk - SP@TKAUF Startseite">
+        <span class="brand__mark" aria-hidden="true">S</span>
+        <span class="brand__name">Kiosk – SP@TKAUF</span>
+      </a>
+
+      <button class="nav__toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#sortiment">Sortiment</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#infos">Infos</a>
+        <a href="#kontakt">Anfahrt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="badge">Kiosk / Spätkauf • Berlin-Adlershof</p>
+          <h1>Kiosk – SP@TKAUF</h1>
+          <p class="lead">
+            Schnell was holen? Getränke, Snacks und alles für den Abend – zentral in Adlershof.
+            Öffnungszeiten & Route auf einen Blick.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="https://maps.app.goo.gl/fc719J3gFVosW4Zi8?g_st=ic" target="_blank" rel="noopener">Route öffnen</a>
+            <a class="btn btn--ghost" href="#sortiment">Sortiment ansehen</a>
+          </div>
+
+          <div class="infoRow">
+            <div class="infoCard">
+              <div class="infoCard__k">Adresse</div>
+              <div class="infoCard__v">Dörpfeldstraße 12, 12489 Berlin</div>
+            </div>
+            <div class="infoCard">
+              <div class="infoCard__k">Kontakt</div>
+              <div class="infoCard__v mutedSmall">Keine Telefonnummer hinterlegt</div>
+            </div>
+          </div>
+
+          <div class="hero__chips">
+            <a class="chip" href="#infos">Öffnungszeiten</a>
+            <a class="chip" href="https://maps.app.goo.gl/fc719J3gFVosW4Zi8?g_st=ic" target="_blank" rel="noopener">Google Maps</a>
+            <a class="chip" href="#kontakt">Anfahrt</a>
+          </div>
+
+          <div class="alert">
+            <div class="alert__dot" aria-hidden="true"></div>
+            <div class="alert__text">
+              Hinweis: Öffnungszeiten können kurzfristig abweichen. Bitte im Google-Maps-Profil prüfen.
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__panel" aria-hidden="true">
+          <div class="panel">
+            <div class="panel__media">
+              <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1800&q=80" alt="">
+              <div class="panel__mediaFade"></div>
+              <div class="panel__tag">Spätkauf</div>
+            </div>
+            <div class="panel__body">
+              <div class="panel__title">Heute geöffnet</div>
+              <div class="panel__hours">
+                <div class="row"><span>Öffnungszeiten</span><span>Bitte in Maps prüfen</span></div>
+              </div>
+              <div class="panel__actions">
+                <a class="miniBtn" href="https://maps.app.goo.gl/fc719J3gFVosW4Zi8?g_st=ic" target="_blank" rel="noopener">Route</a>
+                <a class="miniBtn miniBtn--light" href="#kontakt">Standort</a>
+              </div>
+              <div class="panel__note">Tipp: Fotos & aktuelle Zeiten findest du im Google-Maps-Profil.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__fade" aria-hidden="true"></div>
+    </section>
+
+    <section class="section" id="sortiment">
+      <div class="container">
+        <div class="section__head">
+          <h2>Sortiment</h2>
+          <p>Eine schnelle Auswahl – ideal für den spontanen Einkauf.</p>
+        </div>
+
+        <div class="grid cards">
+          <article class="card">
+            <div class="card__icon">🥤</div>
+            <h3>Getränke</h3>
+            <ul class="list">
+              <li>Softdrinks, Wasser</li>
+              <li>Bier & Mixgetränke</li>
+              <li>Energy & Eistee</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">🍫</div>
+            <h3>Snacks</h3>
+            <ul class="list">
+              <li>Süßes & Salziges</li>
+              <li>Chips & Schokolade</li>
+              <li>To-go für unterwegs</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">🧾</div>
+            <h3>Schnell & unkompliziert</h3>
+            <p class="muted">
+              Vorbeikommen, mitnehmen, fertig. Für aktuelle Angebote gern direkt im Laden schauen.
+            </p>
+            <a class="btn btn--primary btn--full" href="https://maps.app.goo.gl/fc719J3gFVosW4Zi8?g_st=ic" target="_blank" rel="noopener">Route öffnen</a>
+          </article>
+        </div>
+
+        <div class="ctaStrip">
+          <div>
+            <h3>Aktuelle Infos</h3>
+            <p class="muted">Öffnungszeiten, Bewertungen & Fotos findest du im Google-Maps-Profil.</p>
+          </div>
+          <a class="btn btn--ghost" href="https://maps.app.goo.gl/fc719J3gFVosW4Zi8?g_st=ic" target="_blank" rel="noopener">In Google Maps öffnen</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="galerie">
+      <div class="container">
+        <div class="section__head">
+          <h2>Galerie</h2>
+          <p>Beispielfotos zur Veranschaulichung (Originalfotos bitte im Google-Maps-Profil ansehen).</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="shot shot--wide">
+            <img src="https://images.unsplash.com/photo-1580913428706-c311e67898b3?auto=format&fit=crop&w=1800&q=80" alt="Kiosk Regale" loading="lazy">
+          </figure>
+          <figure class="shot">
+            <img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=1200&q=80" alt="Snacks" loading="lazy">
+          </figure>
+          <figure class="shot">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=80" alt="Getränke" loading="lazy">
+          </figure>
+        </div>
+
+        <div class="noteCard">
+          <div class="noteCard__k">Hinweis</div>
+          <div class="noteCard__v">Für Originalfotos des Standorts bitte das Google-Maps-Profil öffnen.</div>
+          <a class="btn btn--ghost" href="https://maps.app.goo.gl/fc719J3gFVosW4Zi8?g_st=ic" target="_blank" rel="noopener">Google Maps öffnen</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="infos">
+      <div class="container">
+        <div class="section__head">
+          <h2>Infos</h2>
+          <p>Alles Wichtige für deinen Besuch.</p>
+        </div>
+
+        <div class="grid info">
+          <div class="infoBox">
+            <h3>Öffnungszeiten</h3>
+            <div class="hours">
+              <div class="row"><span>Heute</span><span>Bitte in Maps prüfen</span></div>
+            </div>
+            <p class="muted" style="margin-top:10px;">Da keine festen Zeiten vorliegen, bitte im Google-Maps-Profil nachschauen.</p>
+          </div>
+
+          <div class="infoBox">
+            <h3>Adresse</h3>
+            <p class="muted">Dörpfeldstraße 12<br>12489 Berlin</p>
+            <a class="link" href="https://maps.app.goo.gl/fc719J3gFVosW4Zi8?g_st=ic" target="_blank" rel="noopener">Route planen →</a>
+          </div>
+
+          <div class="infoBox">
+            <h3>Kontakt</h3>
+            <p class="muted">Keine Telefonnummer hinterlegt. Am besten direkt vorbeikommen.</p>
+            <div class="stack">
+              <a class="btn btn--primary btn--full" href="https://maps.app.goo.gl/fc719J3gFVosW4Zi8?g_st=ic" target="_blank" rel="noopener">Route öffnen</a>
+              <a class="btn btn--ghost btn--full" href="https://maps.app.goo.gl/fc719J3gFVosW4Zi8?g_st=ic" target="_blank" rel="noopener">Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="kontakt">
+      <div class="container">
+        <div class="section__head">
+          <h2>Anfahrt</h2>
+          <p>So findest du Kiosk – SP@TKAUF.</p>
+        </div>
+
+        <div class="grid contact">
+          <div class="contactCard">
+            <div class="contactCard__item">
+              <div class="label">Adresse</div>
+              <div class="value">Dörpfeldstraße 12, 12489 Berlin</div>
+            </div>
+            <div class="contactCard__item">
+              <div class="label">Kontakt</div>
+              <div class="value mutedSmall">Keine Telefonnummer hinterlegt</div>
+            </div>
+            <div class="contactCard__item">
+              <div class="label">Google Maps</div>
+              <a class="value" href="https://maps.app.goo.gl/fc719J3gFVosW4Zi8?g_st=ic" target="_blank" rel="noopener">Profil öffnen</a>
+            </div>
+
+            <div class="contactCard__actions">
+              <a class="btn btn--primary btn--full" href="https://maps.app.goo.gl/fc719J3gFVosW4Zi8?g_st=ic" target="_blank" rel="noopener">Route planen</a>
+              <a class="btn btn--ghost btn--full" href="#top">Nach oben</a>
+            </div>
+
+            <p class="fineprint">Vorschau-Version. Bitte Öffnungszeiten im Google-Maps-Profil prüfen.</p>
+          </div>
+
+          <div class="mapWrap" aria-label="Karte">
+            <iframe
+              title="Kiosk – SP@TKAUF – Google Maps"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=D%C3%B6rpfeldstra%C3%9Fe%2012%2C%2012489%20Berlin&output=embed">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="footerCta">
+          <div>
+            <h2>Schnell vorbei?</h2>
+            <p class="muted">Öffne die Route und komm direkt vorbei.</p>
+          </div>
+          <div class="footerCta__actions">
+            <a class="btn btn--primary" href="https://maps.app.goo.gl/fc719J3gFVosW4Zi8?g_st=ic" target="_blank" rel="noopener">Route</a>
+            <a class="btn btn--ghost" href="#kontakt">Standort</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <div class="footer__brand">Kiosk – SP@TKAUF</div>
+        <div class="footer__meta">Dörpfeldstraße 12, 12489 Berlin</div>
+      </div>
+      <div class="footer__links">
+        <a href="#sortiment">Sortiment</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#kontakt">Anfahrt</a>
+        <a href="#top">Nach oben</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Kiosk – SP@TKAUF</span>
+      <span class="sep">•</span>
+      <a href="#" aria-label="Impressum">Impressum</a>
+      <span class="sep">•</span>
+      <a href="#" aria-label="Datenschutz">Datenschutz</a>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.querySelector('.nav__toggle');
+    const links = document.getElementById('navLinks');
+    btn?.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      links.classList.toggle('is-open');
+    });
+    document.querySelectorAll('.nav__links a').forEach(a => {
+      a.addEventListener('click', () => {
+        btn.setAttribute('aria-expanded', 'false');
+        links.classList.remove('is-open');
+      });
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
